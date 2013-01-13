@@ -8,8 +8,8 @@ Therefor, let's start with that:
 
 _Options-> Hotkeys-> Add ->_
 
-1. Set Hotkey with "On key up":
-_Show Advanced Options -> Plugins -> Plugin Hotkey -> CrossTalk -> SnT Stop_
+1. **Set Hotkey with "On key up":**
+**_Show Advanced Options -> Plugins -> Plugin Hotkey -> CrossTalk -> SnT Stop_**
 
 2. Set same Hotkey with "On key down":
 _Show Advanced Options -> Plugins -> Plugin Hotkey -> CrossTalk -> Next Tab and Talk Start_
