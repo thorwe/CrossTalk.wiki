@@ -1,4 +1,4 @@
-The Switch'n'Talk module merges two TS Hotkeys into one:
+The Switch'n'Talk module merges two [Teamspeak 3](http://www.teamspeak.com/) Hotkeys into one:
 Switch to some tab, activate Push-to-talk (or whisper)
 
 # Setup:
