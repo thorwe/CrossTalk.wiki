@@ -18,7 +18,7 @@ For whispering, I've provided one often used variant, whispering to all channelc
 
 If you want to specify the target server and/or need a more specific whisper list, you have to use "Plugin Command" for the "On key down" action: [CrossTalk Plugin Commands](https://github.com/thorwe/CrossTalk/wiki/Plugin-Commands)
 
-### An Example
+### An advanced example using Plugin Commands
 
 `/ct`: Basic CrossTalk command
 
