@@ -3,7 +3,7 @@ Switch to some tab, activate Push-to-talk (or whisper)
 
 # Setup:
 
-All Switch'n'Talk actions, no matter if Hotkeys or Plugin Commands need the same universal action on key release to return to the previous tab.
+All Switch'n'Talk actions, no matter if Hotkeys or [Plugin Commands](https://github.com/thorwe/CrossTalk/wiki/Plugin-Commands) need the same universal action on key release to return to the previous tab.
 Therefor, let's start with that:
 
 _Options-> Hotkeys-> Add ->_
@@ -16,7 +16,7 @@ _Show Advanced Options -> Plugins -> Plugin Hotkey -> CrossTalk -> Next Tab and 
 
 For whispering, I've provided one often used variant, whispering to all channelcommander on all channels. Setup is equivalent to 2.
 
-If you want to specify the target server and/or need a more specific whisper list, you have to use "Plugin Command" for the "On key down" action: CrossTalk Plugin Commands
+If you want to specify the target server and/or need a more specific whisper list, you have to use "Plugin Command" for the "On key down" action: [CrossTalk Plugin Commands](https://github.com/thorwe/CrossTalk/wiki/Plugin-Commands)
 
 ### An Example
 
