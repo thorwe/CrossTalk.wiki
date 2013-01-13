@@ -1,0 +1,21 @@
+The basic plugin command for CrossTalk is `/ct`.
+Commands therefor have the form `/ct <somecommand> [arguments]`.
+
+Current commands are as follows:
+
+### Switch'n'Talk module:
+* `TS3_SWITCH_N_TALK_END`: Same as the HotKey "SnT Stop"; universal OnKeyUp Handler
+* `TS3_NEXT_TAB_AND_TALK_START`: Same as the HotKey "Next Tab and Talk Start"
+* `TS3_SWITCH_TAB_AND_TALK_START <ServerName>`: Switch to a specified server tab and talk
+* `TS3_NEXT_TAB_AND_WHISPER_ALL_CC_START`: Same as the Hotkey "Next Tab and whisper all channel commanders"
+* `TS3_NEXT_TAB_AND_WHISPER_START <GroupWhisperType> <GroupWhisperTargetMode>`
+* `TS3_SWITCH_TAB_AND_WHISPER_START <ServerName> <GroupWhisperType> <GroupWhisperTargetMode>`
+
+`<ServerName>`: Connect to a server, select the root of the tree to the left, look at "Name" on the right side
+
+`<GroupWhisperType>`: `CHANNELCOMMANDER` or `ALLCLIENTS`
+
+`<GroupWhisperTargetMode>`: `ALL` `CURRENTCHANNEL` `ALLPARENTCHANNELS` `SUBCHANNELS` `PARENTCHANNEL` `CHANNELFAMILYANCESTORCHANNELFAMILY`
+
+### Stereo Position Spread module
+* `SET_BLOCKED <true|false>`: Enables other plugins to temporarily disable the SPS module
