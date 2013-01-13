@@ -1,4 +1,4 @@
-The Switch'n'Talk module merges two TS HotKeys into one:
+The Switch'n'Talk module merges two TS Hotkeys into one:
 Switch to some tab, activate Push-to-talk (or whisper)
 
 # Setup:
@@ -8,10 +8,10 @@ Therefor, let's start with that:
 
 _Options-> Hotkeys-> Add ->_
 
-1. Set HotKey with "On key up":
+1. Set Hotkey with "On key up":
 _Show Advanced Options -> Plugins -> Plugin Hotkey -> CrossTalk -> SnT Stop_
 
-2. Set same HotKey with "On key down":
+2. Set same Hotkey with "On key down":
 _Show Advanced Options -> Plugins -> Plugin Hotkey -> CrossTalk -> Next Tab and Talk Start_
 
 For whispering, I've provided one often used variant, whispering to all channelcommander on all channels. Setup is equivalent to 2.
@@ -30,4 +30,4 @@ is the command for switching to the next tab, which takes two arguments:
 
 2. `<GroupWhisperTargetMode>`: `ALL` `CURRENTCHANNEL` `ALLPARENTCHANNELS` `SUBCHANNELS` `PARENTCHANNEL` `CHANNELFAMILYANCESTORCHANNELFAMILY`
 
-So, the equivalent for the provided HotKey "Next Tab and Whisper all Channel Commanders" would be: `/ct TS3_NEXT_TAB_AND_WHISPER_START CHANNELCOMMANDER ALL`
+So, the equivalent for the provided Hotkey "Next Tab and Whisper all Channel Commanders" would be: `/ct TS3_NEXT_TAB_AND_WHISPER_START CHANNELCOMMANDER ALL`
