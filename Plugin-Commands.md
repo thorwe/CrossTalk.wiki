@@ -11,7 +11,8 @@ Current commands are as follows:
 * `TS3_NEXT_TAB_AND_WHISPER_START` `<GroupWhisperType>` `<GroupWhisperTargetMode>`
 * `TS3_SWITCH_TAB_AND_WHISPER_START` `<ServerName>` `<GroupWhisperType>` `<GroupWhisperTargetMode>`
 
-`<ServerName>`: Connect to a server, select the root of the tree to the left, look at "Name" on the right side
+`<ServerName>`: Connect to a server, select the root of the tree to the left, look at "Name" on the right side. If the server name contains spaces, make sure you surround it with double quotes.
+Ie.: /ct TS3_SWITCH_TAB_AND_TALK_START "My TS3 Server"
 
 `<GroupWhisperType>`: `CHANNELCOMMANDER` or `ALLCLIENTS`
 
