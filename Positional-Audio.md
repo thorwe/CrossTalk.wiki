@@ -14,7 +14,7 @@ The list of _currently supported_ games is as follows:
 * Counter-Strike Source
 * Day of Defeat: Source
 * ezquake
-* Guild Wars 2
+* Guild Wars 2 _(confirmed)_
 * Half Life 2: Deathmatch
 * ioquake3
 * [Minecraft Mod](http://www.minecraftforum.net/topic/217587-152-mod-mumblelink-ml-smp-lan-mumble-realism-directional-voip/)
