@@ -1,4 +1,4 @@
-The Positional Audio module enables you to hear clients from the position they are in a game.
+The Positional Audio module enables you to hear clients from the position they are in a supported game.
 
 ## Setup
 
