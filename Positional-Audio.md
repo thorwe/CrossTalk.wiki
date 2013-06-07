@@ -24,4 +24,4 @@ The list of _currently supported_ games is as follows:
 * Team Fortress 2
 * Warsow
 
-It's currently not planned to implement any support that doesn't use the official convention. Hopefully this'll push developers to implement it.
+It's currently **not** planned to implement any support that doesn't use the official convention. Hopefully this'll entice developers to implement it.
