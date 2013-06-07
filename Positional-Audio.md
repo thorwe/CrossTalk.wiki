@@ -5,6 +5,8 @@ The Positional Audio module enables you to hear clients from the position they a
 To process positional audio streams, CrossTalk uses the build-in Teamspeak 3D Positioning functionality.
 You need to enable that in your playback profile yourself, since unfortunately this isn't available to the plugin API currently.
 
+Positional Information is communicated over the Teamspeak server. You may run into trouble with harsher server flood settings.
+
 ## Supported Games/Environments
 
 CrossTalk gets the positional information by implementing compatibility to the official Mumble 3D Positioning convention. This way, developers catch two with one, and for the user it means it's completely save to use - as (potentially) opposed to the unofficial reading of memory.
