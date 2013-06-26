@@ -33,4 +33,8 @@ It's currently **not** planned to implement any support that doesn't use the off
 
 * Does everyone need to download the plugin for this to work?
 
-Yes. Only the player position is available locally.
+_Yes. Only the player position is available locally._
+
+* I use only one half of my headset, is there a way to not hear it but still enable others?
+
+_Yes. Just leave the TS Client's 3D Option disabled while the module is enabled._
