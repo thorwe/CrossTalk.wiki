@@ -45,4 +45,4 @@ _When you click on a client in Teamspeak, information is shown on the right side
 
 * Why send position updates when not talking at all?
 
-There's no way to guarantee that when you beginn to talk, the position information would reach the other ends beforehand. This is to avoid that the first parts of the audio data are positioned based on very old data.
+_There's no way to guarantee that when you beginn to talk, the position information would reach the other ends beforehand. This is to avoid that the first parts of the audio data are positioned based on very old data._
