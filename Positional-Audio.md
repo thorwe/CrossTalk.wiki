@@ -34,4 +34,3 @@ It's currently **not** planned to implement any support that doesn't use the off
 * Does everyone need to download the plugin for this to work?
 
 Yes. Only the player position is available locally.
-You were able to download Angry Birds, weren't you.
