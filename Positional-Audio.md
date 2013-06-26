@@ -38,3 +38,7 @@ _Yes. Only the player position is available locally._
 * I use only one half of my headset, is there a way to not hear it but still enable others?
 
 _Yes. Just leave the TS Client's 3D Option disabled while the module is enabled._
+
+* How can I see who's with me?
+
+_When you click on a client in Teamspeak, information is shown on the right side, if there is anything to show that is._
