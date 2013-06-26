@@ -1,7 +1,7 @@
 The Positional Audio module enables you to hear clients from the position they are in a supported game.
 
 ## Setup
-
+![Positional Audio](https://github.com/thorwe/CrossTalk/raw/master/misc/ct_screenie_posa.png "Positional Audio")
 To process positional audio streams, CrossTalk uses the build-in Teamspeak 3D Positioning functionality.
 You need to enable that in your playback profile yourself to enable audio processing on your end, since unfortunately this isn't available to the plugin API currently.
 The module window tells you about the current status.
