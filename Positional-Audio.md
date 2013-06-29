@@ -43,6 +43,6 @@ _Yes. Just leave the TS Client's 3D Option disabled while the module is enabled.
 
 _When you click on a client in Teamspeak, information is shown on the right side, if there is anything to show that is._
 
-* Why send position updates when not talking at all?
+* Why send position updates while not talking at all?
 
 _There's no way to guarantee that when you beginn to talk, the position information would reach the other ends beforehand. This is to avoid that the first parts of the audio data are positioned based on potentionally very old data._
