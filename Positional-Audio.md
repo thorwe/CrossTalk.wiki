@@ -27,7 +27,7 @@ The list of _currently supported_ games is as follows:
 * Team Fortress 2
 * Warsow
 
-It's currently **not** planned to implement any support that doesn't use the official convention. Hopefully this'll entice developers to implement it. Finally, while I figure a broader application of a single convention benefits everyone, I think it's only fair when Mumble maintains an edge on individual implementations while CrossTalk hopefully helps increasing Link's momentum in becoming a de facto, non-proprietary standard. There's still a way to add games oneself via simply taking the approach the [Minecraft Mod](http://www.minecraftforum.net/topic/217587-152-mod-mumblelink-ml-smp-lan-mumble-realism-directional-voip/) chose, which also enables you to provide to both Mumble and CrossTalk with a single mod.
+It's currently **not** planned to implement any support that doesn't use the official convention. Hopefully this'll entice developers to implement it. Finally, while I figure a broader application of a single convention benefits everyone, I think it's only fair when Mumble maintains an edge on individual implementations while CrossTalk hopefully helps increasing Link's momentum in becoming a de facto standard. There's still a way to add games oneself via simply taking the approach the [Minecraft Mod](http://www.minecraftforum.net/topic/217587-152-mod-mumblelink-ml-smp-lan-mumble-realism-directional-voip/) chose, which also enables you to provide to both Mumble and CrossTalk with a single mod.
 
 ## FAQ
 
