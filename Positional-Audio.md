@@ -46,3 +46,7 @@ _When you click on a client in Teamspeak, information is shown on the right side
 * Why send position updates while not talking at all?
 
 _There's no way to guarantee that when you beginn to talk, the position information would reach the other ends beforehand. This is to avoid that the first parts of the audio data are positioned based on potentionally very old data._
+
+* I get some re-try as admin message when trying to install the plugin. However nothing will do! WTF?
+
+_The Teamspeak plugin installer cannot handle installing plugins while Teamspeak is running. Close Teamspeak before running the installer._
