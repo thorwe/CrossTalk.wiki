@@ -33,7 +33,7 @@ It's currently **not** planned to implement any support that doesn't use the off
 
 * Does everyone need to download the plugin for this to work?
 
-_Yes. Only the player position is available locally._
+_Yes. Only the player position is available locally. We need both your position and the position of the person talking to you._
 
 * I use only one half of my headset, is there a way to not hear it but still enable others?
 
