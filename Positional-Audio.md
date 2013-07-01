@@ -6,7 +6,7 @@ To process positional audio streams, CrossTalk uses the build-in Teamspeak 3D Po
 You need to enable that in your playback options yourself to enable audio processing on your end, since unfortunately this isn't available to the plugin API currently. Also note this setting is global, in contrast to it being visualized as being part of a playback profile.
 The module window tells you about the current status.
 
-Positional Information is communicated over the Teamspeak server. You may run into trouble with harsher server flood settings. The module window allows you to change send intervals to counter that.
+Positional Information is communicated over the Teamspeak server. You may run into trouble with harsher server flood settings. The module window allows you to change send intervals to counter that. The default values should work fine for standard server settings, however if you hit the servers flood protection, positioning data will automatically be blocked for this server and you're notified. You then might wanna wait a couple of minutes before unblocking it after adjusting your settings, so the accumulated "flood ticks" have time to decrease to normal level.
 
 ## Supported Games/Environments
 
