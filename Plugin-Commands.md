@@ -7,6 +7,8 @@ Ie.: /ct TS3_SWITCH_TAB_AND_TALK_START "My TS3 Server"
 Current commands are as follows:
 ### General
 * `TOGGLE_SELF_SERVER_GROUP` `<ServerName>` `<ServerGroupName>`: Add/remove yourself from a servergroup via hotkeys
+* `SET_SELF_CHANNEL_GROUP` `<ServerName>` `<ChannelGroupName>`: Set your channelgroup for the channel you're in
+* `SET_SELF_CHANNEL_GROUP_INHERITED` `<ServerName>` `<ChannelGroupName>`: Set your channelgroup for the channel you're in, but targeting the channel the channelgroups are inherited from
 
 ### Switch'n'Talk module:
 * `TS3_SWITCH_N_TALK_END`: Same as the HotKey "SnT Stop"; universal OnKeyUp Handler
