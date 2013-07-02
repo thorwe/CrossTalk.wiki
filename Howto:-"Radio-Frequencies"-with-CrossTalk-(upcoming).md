@@ -1,0 +1,2 @@
+It's often requested to have several "frequencies" within one channel, so parties inside a larger formation can communicate independently, while global communication is still possible.
+While that's already doable without any plugins using separate channels and whispers, it apparently is conceived to be more convenient to have the former option.
