@@ -7,8 +7,8 @@ We're going to use channel groups for that, so let's say you've created channel 
 Now, you can switch channel groups (if permitted to do so) by right-clicking your avatar in the client and switching it for the channel you're in. But that sucks when in-game, having to tab out, getting distracted.
 
 ### Setting up
-That's where the first CrossTalk plugin command comes into play:
-Go to the Clients Hotkey Options -> Add -> Advanced -> Plugins -> Run Plugin Command, enter
+That's where the first CrossTalk plugin command comes into play:  
+Go to the Clients Hotkey Options -> Add -> Advanced -> Plugins -> Run Plugin Command, enter  
 `/ct SET_SELF_CHANNEL_GROUP "Our TS Server Name" "Flight Crew 1"`
 and set it to use let's say Alt-1.
 Repeat for Flight Crew 2-5 with Alt-2 to 5.
