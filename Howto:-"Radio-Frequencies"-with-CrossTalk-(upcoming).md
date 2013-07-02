@@ -2,17 +2,21 @@ It's often requested to have several "frequencies" within one channel, so partie
 While that's already doable without any plugins using separate channels and whisperlists, it apparently is conceived to be more convenient to have the former option.
 
 We're going to use channel groups for that, so let's say you've created channel groups "Flight Crew 1-5" already.
+
 Now, you can switch channel groups (if permitted to do so) by right-clicking your avatar in the client and switching it for the channel you're in. But that sucks when in-game, having to tab out, getting distracted.
+
 That's where the first CrossTalk plugin command comes into play:
 Go to the Clients Hotkey Options -> Add -> Advanced -> Plugins -> Run Plugin Command, enter
 `/ct SET_SELF_CHANNEL_GROUP "Our TS Server Name" "Flight Crew 1"`
 and set it to use let's say Alt-1.
 Repeat for Flight Crew 2-5 with Alt-2 to 5.
+
 Now let's add another one for being in no Flight Crew, using your usual channel group, e.g.
 `/ct SET_SELF_CHANNEL_GROUP "Our TS Server Name" Guest`
 
 So far so good, now we're able to switch channel groups aka Flight Crews via hotkeys, great.
 However, the client only allows us to hard-set target channel groups for whispers, so we'd need 5 Hotkeys to talk to those Flight Crews and always keep in mind the one we're actually in. That may be attractive for leaders, but for Crew members that ain't really beautiful.
+
 Hence, meet the second CrossTalk Plugin Command:
 /ct TS3_SWITCH_TAB_AND_WHISPER_START` "Our TS Server Name" CHANNEL_GROUP CURRENT
 Set it for "On key down".
