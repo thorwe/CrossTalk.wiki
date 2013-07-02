@@ -9,7 +9,7 @@ Now, you can switch channel groups (if permitted to do so) by right-clicking you
 ### Setting up
 #### Switching channel groups
 That's where the first CrossTalk plugin command comes into play:  
-Go to the Clients Hotkey Options -> Add -> Advanced -> Plugins -> Run Plugin Command, enter  
+Go to the Clients Hotkey Options -> Add -> Advanced -> Plugins -> _Run Plugin Command_, enter  
 `/ct SET_SELF_CHANNEL_GROUP "Our TS Server Name" "Flight Crew 1"`  
 and set it to use let's say Alt-1.
 Repeat for Flight Crew 2-5 with Alt-2 to 5.
@@ -24,7 +24,7 @@ However, the client only allows us to hard-set target channel groups for whisper
 Hence, meet the second CrossTalk Plugin Command:
 `/ct TS3_SWITCH_TAB_AND_WHISPER_START "Our TS Server Name" CHANNEL_GROUP CURRENT`  
 Set it for "On key down".  
-Now add another keybind, this time go to Advanced -> Plugins -> Plugin Hotkey -> crosstalk -> `SnT Stop`  
+Now add another keybind, this time go to Advanced -> Plugins -> _Plugin Hotkey_ -> crosstalk -> `SnT Stop`  
 Set it for "On key up".
 
 Now you can use this hotkey to whisper to everyone in the channel that is in the same channel group as you.
