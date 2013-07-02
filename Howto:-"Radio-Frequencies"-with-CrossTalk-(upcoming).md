@@ -22,9 +22,9 @@ So far so good, now we're able to switch channel groups aka Flight Crews via hot
 However, the client only allows us to hard-set target channel groups for whispers, so we'd need 5 Hotkeys to talk to those Flight Crews and always keep in mind the one we're actually in. That may be attractive for leaders, but for Crew members that ain't really beautiful.
 
 Hence, meet the second CrossTalk Plugin Command:
-/ct TS3_SWITCH_TAB_AND_WHISPER_START` "Our TS Server Name" CHANNEL_GROUP CURRENT
-Set it for "On key down".
-Now add another keybind, this time go to Advanced -> Plugins -> Plugin Hotkey -> crosstalk -> SnT Stop
+`/ct TS3_SWITCH_TAB_AND_WHISPER_START` "Our TS Server Name" CHANNEL_GROUP CURRENT`  
+Set it for "On key down".  
+Now add another keybind, this time go to Advanced -> Plugins -> Plugin Hotkey -> crosstalk -> `SnT Stop`  
 Set it for "On key up".
 
 Now you can use this hotkey to whisper to everyone in the channel that is in the same channel group as you.
