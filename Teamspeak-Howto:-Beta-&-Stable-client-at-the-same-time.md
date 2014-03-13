@@ -19,12 +19,13 @@ Independent settings:
 Copy your stable client's settings to _TeamspeakBeta\config_. If you have it in a), it's that simple. If you have it in b), you just copy the _%APPDATA%\TS3Client_ folder to _TeamspeakBeta_ and rename it to _config_.
 
 Now, upgrade your client in _TeamspeakBeta_ to the beta channel via the usual procedure.
-Go to the Teamspeak_beta folder and create a file named "update.ini" with this content:
+Go to the _TeamspeakBeta_ folder and create a file named "update.ini" with this content:
 
     [Channel]
     beta=true
 
 Create a shortcut to the beta .exe for convenience.
 
-You're finished, you can now start either the beta or the stable client without up- and downgrading.
+You're finished, you can now start either the beta or the stable client without up- and downgrading all the time.
+
 The thing to watch out for now is if you install a plugin that's aimed for the beta, you need to manually point the package installer to the location of the beta client, since the windows registry knows only about the stable.
