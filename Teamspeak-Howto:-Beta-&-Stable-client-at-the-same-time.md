@@ -6,7 +6,7 @@ So, if you're eager to check out a beta, but want to keep stable as an alternati
 I just have two "installations".
 
 Teamspeak rarely uses the registry, most notably is the use of associating plugin installation files with the package installer.
-Your configuration, based on your choice on installation, is either in a) your Teamspeak folder (causing you trouble with UAC if that's in a standard installation path), or at b) `%APPDATA%\TS3Client`.
+Your settings, based on your choice on installation, is either in a) your Teamspeak folder (causing you trouble with UAC if that's in a standard installation path), or at b) `%APPDATA%\TS3Client`.
 The client simply uses the search order of "if there's no a) look at b)".
 
 We can utilize that to have two installation with either the same, or independent settings.
