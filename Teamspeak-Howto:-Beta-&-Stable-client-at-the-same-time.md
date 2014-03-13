@@ -9,7 +9,7 @@ Teamspeak rarely uses the registry, most notably is the use of associating plugi
 Your settings, based on your choice on installation, is either in a) your Teamspeak folder (causing you trouble with UAC if that's in a standard installation path), or at b) `%APPDATA%\TS3Client`.
 The client simply uses the search order of "if there's no a) look at b)".
 
-We can utilize that to have two installation with either the same, or independent settings.
+We can utilize that to have two installations with either the same, or independent settings.
 
 You start off having the stable client.
 Instead of doing the beta upgrade to that, you **copy** the Teamspeak folder to a different place. If you want independent settings, which I'd generally recommend, make sure the target is outside of the reign of UAC, outside of program files, like _C:\TeamspeakBeta_.
