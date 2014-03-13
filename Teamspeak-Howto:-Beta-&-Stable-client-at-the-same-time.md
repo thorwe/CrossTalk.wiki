@@ -16,7 +16,7 @@ Instead of doing the beta upgrade to that, you **copy** the Teamspeak folder to 
 That's because for independent settings we want to have them in _TeamspeakBeta\config_. Settings want to change, hence trouble with UAC.
 
 Independent settings:
-Copy your stable client's settings to _TeamspeakBeta\config_. If you have it in a), it's that simple. If you have it in b), you just copy the TS3Client folder to Teamspeak_beta and rename it to config.
+Copy your stable client's settings to _TeamspeakBeta\config_. If you have it in a), it's that simple. If you have it in b), you just copy the _%APPDATA%\TS3Client_ folder to _TeamspeakBeta_ and rename it to _config_.
 
 Now, upgrade your client in _TeamspeakBeta_ to the beta channel via the usual procedure.
 Go to the Teamspeak_beta folder and create a file named "update.ini" with this content:
