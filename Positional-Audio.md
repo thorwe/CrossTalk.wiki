@@ -22,6 +22,7 @@ The list of _currently supported_ games is as follows:
 * Half Life 2: Deathmatch
 * ioquake3
 * [Minecraft Mod](http://www.minecraftforum.net/topic/217587-152-mod-mumblelink-ml-smp-lan-mumble-realism-directional-voip/)
+* [Miscreated](http://miscreatedgame.com/news/patch-34)
 * Regnum-Online
 * Revenge Of The Cats: Ethernet
 * Sauerbraten
