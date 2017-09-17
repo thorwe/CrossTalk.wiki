@@ -6,5 +6,4 @@ Welcome to the CrossTalk wiki!
 
 ## Module manuals
 * [Positional Audio](https://github.com/thorwe/CrossTalk/wiki/Positional-Audio)
-* [Radio FX](https://github.com/thorwe/CrossTalk/wiki/Radio-FX)
 * [Switch'n'Talk](https://github.com/thorwe/CrossTalk/wiki/Switch'n'Talk)
