@@ -1,5 +1,5 @@
 The Radio FX module enables you to hear clients as if they'd be talking through a walkie talkie.
-![Radio FX](https://github.com/thorwe/CrossTalk/raw/master/misc/ct_screenie_radio.png "Radio FX")
+![Radio FX](https://github.com/thorwe/teamspeak-plugin-radiofx/raw/master/misc/screenie.png "Radio FX")
 
 There are three independent settings:
 * Clients on the current tab
